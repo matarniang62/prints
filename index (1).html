@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KaayPrints - Sachets personnalisés pour tailleurs, bijoutiers et boutiques au Sénégal. Livraison partout en moins de 48h. À partir de 15.000 FCFA.">
+<title>KaayPrints • Sachets Personnalisés Pros • Dakar</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --magenta: #EC008C;
+  --magenta-dark: #B8006E;
+  --cyan: #00AEEF;
+  --yellow: #FFF200;
+  --black: #1A1A1A;
+  --cream: #FFF8F3;
+  --gray: #6B6B6B;
+  --whatsapp: #25D366;
+  --shadow-bold: 6px 6px 0 var(--black);
+  --shadow-magenta: 6px 6px 0 var(--magenta);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ============ BANNIÈRE URGENCE ============ */
+.urgency-bar {
+  background: var(--black);
+  color: var(--yellow);
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  overflow: hidden;
+}
+
+.urgency-bar span {
+  display: inline-block;
+  animation: scroll-text 22s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes scroll-text {
+  0% { transform: translateX(20%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ============ HEADER ============ */
+header {
+  background: var(--cream);
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--black);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 12px;
+}
+
+.logo-block { display: flex; flex-direction: column; }
+
+.logo {
+  font-weight: 900;
+  font-size: 22px;
+  color: var(--magenta);
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.logo::before { content: "●"; color: var(--cyan); margin-right: 4px; }
+.logo::after { content: "●"; color: var(--yellow); margin-left: 4px; }
+
+.logo-tagline {
+  font-size: 10px;
+  color: var(--gray);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 2px;
+}
+
+.cta-header {
+  background: var(--whatsapp);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 2px solid var(--black);
+  box-shadow: 3px 3px 0 var(--black);
+  transition: transform 0.2s;
+  white-space: nowrap;
+}
+
+.cta-header:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--black); }
+
+/* ============ HERO ============ */
+.hero {
+  padding: 50px 24px 60px;
+  text-align: center;
+  position: relative;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 10%;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  background: var(--magenta);
+  border-radius: 50%;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -50px;
+  left: -50px;
+  width: 250px;
+  height: 250px;
+  background: var(--cyan);
+  border-radius: 50%;
+  opacity: 0.12;
+  z-index: 0;
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.eyebrow {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--black);
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  border: 2px solid var(--black);
+  box-shadow: 3px 3px 0 var(--black);
+  transform: rotate(-2deg);
+}
+
+.hero h1 {
+  font-size: clamp(36px, 8vw, 60px);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 20px;
+  letter-spacing: -2px;
+}
+
+.hero h1 .highlight {
+  color: var(--magenta);
+  position: relative;
+  display: inline-block;
+}
+
+.hero h1 .highlight::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: var(--yellow);
+  z-index: -1;
+}
+
+.hero h1 .script {
+  font-family: 'Caveat', cursive;
+  color: var(--cyan);
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 17px;
+  color: var(--gray);
+  max-width: 540px;
+  margin: 0 auto 28px;
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--magenta);
+  color: white;
+  padding: 18px 36px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 18px;
+  border: 3px solid var(--black);
+  box-shadow: var(--shadow-bold);
+  transition: all 0.2s;
+  margin-bottom: 24px;
+}
+
+.hero-cta:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--black); }
+
+.trust {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--gray);
+  font-weight: 600;
+}
+
+.trust span { display: flex; align-items: center; gap: 4px; }
+
+/* ============ SECTIONS COMMUNES ============ */
+section { padding: 60px 24px; }
+
+.section-title { text-align: center; margin-bottom: 40px; }
+
+.section-title .label {
+  display: inline-block;
+  background: var(--black);
+  color: var(--yellow);
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.section-title h2 {
+  font-size: clamp(28px, 6vw, 42px);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.section-title p {
+  font-size: 16px;
+  color: var(--gray);
+  margin-top: 12px;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ============ POUR QUI ============ */
+.for-who {
+  background: white;
+  border-top: 3px solid var(--black);
+  border-bottom: 3px solid var(--black);
+}
+
+.who-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.who-card {
+  background: var(--cream);
+  padding: 24px 20px;
+  border: 3px solid var(--black);
+  box-shadow: var(--shadow-bold);
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.who-card:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--magenta); background: var(--magenta); color: white; }
+
+.who-icon { font-size: 44px; margin-bottom: 8px; }
+.who-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+.who-card p { color: var(--gray); font-size: 13px; }
+.who-card:hover p { color: rgba(255,255,255,0.9); }
+
+/* ============ POURQUOI ROI ============ */
+.roi {
+  background: var(--cream);
+}
+
+.roi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.roi-card {
+  background: white;
+  padding: 28px;
+  border: 3px solid var(--black);
+  box-shadow: var(--shadow-bold);
+  position: relative;
+}
+
+.roi-card:nth-child(1) { transform: rotate(-1deg); }
+.roi-card:nth-child(2) { transform: rotate(1deg); }
+.roi-card:nth-child(3) { transform: rotate(-1deg); }
+
+.roi-number {
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  background: var(--magenta);
+  color: white;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 20px;
+  border: 3px solid var(--black);
+  box-shadow: 3px 3px 0 var(--black);
+}
+
+.roi-card h3 { font-size: 19px; font-weight: 800; margin: 14px 0 8px; }
+.roi-card p { color: var(--gray); font-size: 14px; }
+
+/* ============ PACKS AVEC ONGLETS ============ */
+.packs { background: white; border-top: 3px solid var(--black); border-bottom: 3px solid var(--black); }
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  border: 3px solid var(--black);
+  background: white;
+  box-shadow: var(--shadow-bold);
+}
+
+.tab {
+  flex: 1;
+  padding: 18px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+  background: white;
+  color: var(--black);
+  transition: all 0.3s;
+  border: none;
+  font-family: inherit;
+  letter-spacing: 0.5px;
+}
+
+.tab:first-child { border-right: 3px solid var(--black); }
+
+.tab.active { background: var(--magenta); color: white; }
+
+.tab .tab-emoji { display: block; font-size: 22px; margin-bottom: 4px; }
+.tab .tab-sub { display: block; font-size: 11px; font-weight: 600; opacity: 0.8; margin-top: 2px; }
+
+.packs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.packs-section { display: none; }
+.packs-section.active { display: block; }
+
+.packs-section .packs-grid { animation: fade-in 0.4s ease-out; }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.pack-card {
+  background: var(--cream);
+  padding: 32px 24px;
+  border: 3px solid var(--black);
+  box-shadow: var(--shadow-bold);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s;
+}
+
+.pack-card:hover { transform: translateY(-6px); box-shadow: 6px 12px 0 var(--black); }
+
+.pack-card.featured {
+  background: var(--black);
+  color: white;
+  transform: scale(1.03);
+  box-shadow: var(--shadow-magenta);
+}
+
+.pack-card.featured:hover { transform: scale(1.03) translateY(-6px); box-shadow: 6px 12px 0 var(--magenta); }
+
+.pack-badge {
+  position: absolute;
+  top: -14px;
+  right: 20px;
+  background: var(--yellow);
+  color: var(--black);
+  padding: 6px 14px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  border: 2px solid var(--black);
+  text-transform: uppercase;
+}
+
+.pack-emoji { font-size: 44px; margin-bottom: 12px; }
+.pack-name { font-size: 24px; font-weight: 900; margin-bottom: 4px; letter-spacing: -0.5px; }
+.pack-qty { font-size: 14px; opacity: 0.7; margin-bottom: 20px; font-weight: 600; }
+
+.pack-price { font-size: 42px; font-weight: 900; line-height: 1; margin-bottom: 4px; }
+.pack-price .currency { font-size: 18px; font-weight: 600; vertical-align: top; }
+.pack-unit { font-size: 13px; opacity: 0.6; margin-bottom: 20px; }
+
+.pack-features { list-style: none; margin-bottom: 24px; flex: 1; }
+
+.pack-features li {
+  padding: 6px 0;
+  font-size: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.pack-features li::before {
+  content: "✓";
+  color: var(--magenta);
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.pack-card.featured .pack-features li::before { color: var(--yellow); }
+
+.pack-cta {
+  background: var(--magenta);
+  color: white;
+  padding: 14px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 50px;
+  border: 2px solid var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+}
+
+.pack-cta:hover { background: var(--magenta-dark); transform: translateY(-2px); }
+.pack-card.featured .pack-cta { background: var(--yellow); color: var(--black); }
+.pack-card.featured .pack-cta:hover { background: white; }
+
+/* ============ COMPARATIF ============ */
+.compare { background: var(--cream); }
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.compare-card {
+  padding: 32px;
+  border: 3px solid var(--black);
+  box-shadow: var(--shadow-bold);
+}
+
+.compare-card.normal { background: white; }
+.compare-card.premium { background: var(--black); color: white; box-shadow: var(--shadow-magenta); }
+
+.compare-card h3 { font-size: 26px; font-weight: 900; margin-bottom: 8px; letter-spacing: -0.5px; }
+
+.compare-card .compare-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.compare-card.normal .compare-tag { background: var(--magenta); color: white; }
+.compare-card.premium .compare-tag { background: var(--yellow); color: var(--black); }
+
+.compare-card ul { list-style: none; margin-bottom: 20px; }
+
+.compare-card ul li {
+  padding: 8px 0;
+  font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.compare-card.normal ul li::before { content: "✓"; color: var(--magenta); font-weight: 900; }
+.compare-card.premium ul li::before { content: "✨"; }
+
+.compare-card .ideal {
+  font-size: 14px;
+  font-style: italic;
+  padding-top: 16px;
+  border-top: 2px dashed currentColor;
+  opacity: 0.8;
+}
+
+/* ============ PROCESS ============ */
+.process { background: white; border-top: 3px solid var(--black); border-bottom: 3px solid var(--black); }
+
+.steps { max-width: 800px; margin: 0 auto; display: grid; gap: 16px; }
+
+.step {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  background: var(--cream);
+  border: 2px solid var(--black);
+}
+
+.step-num {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  background: var(--magenta);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 22px;
+  border: 2px solid var(--black);
+}
+
+.step:nth-child(2) .step-num { background: var(--cyan); }
+.step:nth-child(3) .step-num { background: var(--yellow); color: var(--black); }
+.step:nth-child(4) .step-num { background: var(--black); }
+
+.step-content h4 { font-size: 18px; font-weight: 800; margin-bottom: 4px; }
+.step-content p { color: var(--gray); font-size: 14px; }
+
+/* ============ FAQ ============ */
+.faq { background: var(--cream); }
+
+.faq-list { max-width: 700px; margin: 0 auto; display: grid; gap: 12px; }
+
+.faq-item {
+  background: white;
+  border: 2px solid var(--black);
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.faq-item:hover { box-shadow: 4px 4px 0 var(--magenta); }
+
+.faq-question {
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question::after {
+  content: "+";
+  font-size: 24px;
+  color: var(--magenta);
+  transition: transform 0.2s;
+}
+
+.faq-item.open .faq-question::after { transform: rotate(45deg); }
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s;
+  color: var(--gray);
+  font-size: 15px;
+}
+
+.faq-item.open .faq-answer { max-height: 250px; padding-top: 12px; }
+
+/* ============ CTA FINAL ============ */
+.final-cta {
+  background: var(--magenta);
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::before {
+  content: "🛍️";
+  position: absolute;
+  font-size: 200px;
+  opacity: 0.1;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.final-cta h2 {
+  font-size: clamp(32px, 7vw, 48px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.final-cta p {
+  font-size: 18px;
+  margin-bottom: 32px;
+  opacity: 0.95;
+  position: relative;
+}
+
+.final-cta .hero-cta {
+  background: var(--yellow);
+  color: var(--black);
+  position: relative;
+}
+
+/* ============ FOOTER ============ */
+footer {
+  background: var(--black);
+  color: white;
+  padding: 40px 24px 24px;
+  text-align: center;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--magenta);
+  margin-bottom: 8px;
+}
+
+.footer-tagline { opacity: 0.6; margin-bottom: 24px; font-size: 14px; }
+
+.footer-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 700px;
+  margin: 0 auto 24px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-info-item { font-size: 14px; }
+.footer-info-item strong { display: block; color: var(--yellow); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+.footer-info-item a { color: white; text-decoration: none; }
+.footer-info-item a:hover { color: var(--magenta); }
+
+.footer-contacts {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-contacts a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 2px solid white;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.footer-contacts a:hover { background: var(--magenta); border-color: var(--magenta); }
+
+.copyright {
+  font-size: 12px;
+  opacity: 0.5;
+  padding-top: 12px;
+}
+
+/* ============ FLOATING WHATSAPP ============ */
+.float-wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: var(--whatsapp);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+  z-index: 99;
+  text-decoration: none;
+  animation: pulse 2s infinite;
+  border: 3px solid white;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
+/* ============ ANIMATIONS HERO ============ */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content > * { animation: fade-up 0.6s ease-out backwards; }
+.hero-content .eyebrow { animation-delay: 0.1s; }
+.hero-content h1 { animation-delay: 0.2s; }
+.hero-content p { animation-delay: 0.3s; }
+.hero-content .hero-cta { animation-delay: 0.4s; }
+.hero-content .trust { animation-delay: 0.5s; }
+
+/* ============ RESPONSIVE ============ */
+@media (min-width: 768px) {
+  .pack-card.featured { transform: scale(1.05); }
+}
+
+@media (max-width: 480px) {
+  section { padding: 40px 20px; }
+  .hero { padding: 40px 20px; }
+  .pack-card.featured { transform: none; }
+  .float-wa { width: 56px; height: 56px; font-size: 26px; }
+  .tab { padding: 14px 8px; font-size: 12px; }
+  .logo { font-size: 18px; }
+  .cta-header { padding: 8px 12px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<!-- BANNIÈRE URGENCE -->
+<div class="urgency-bar">
+  <span>🔥 SPÉCIAL TABASKI : -10% sur ta 1ère commande pro • Livraison partout au Sénégal en moins de 48h • 📍 HLM Grand Dakar • Acompte 50% via Wave/OM</span>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-block">
+    <div class="logo">KaayPrints</div>
+    <div class="logo-tagline">Sachets pros • Dakar</div>
+  </div>
+  <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20suis%20pro%20et%20je%20veux%20commander%20des%20sachets" class="cta-header">
+    <span>💬</span> WhatsApp
+  </a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">🛍️ Pour Pros • Spécial Tabaski</span>
+    <h1>
+      Tes sachets, <span class="highlight">ton image</span><br>
+      <span class="script">ton business 🚀</span>
+    </h1>
+    <p>Sachets personnalisés pour <strong>tailleurs, bijoutiers, boutiques et tous commerces</strong>. Ton logo + ton numéro = des clients qui reviennent.</p>
+    
+    <a href="#packs" class="hero-cta">
+      🚀 Voir les packs
+    </a>
+    
+    <div class="trust">
+      <span>📍 HLM Grand Dakar</span>
+      <span>🚚 Livraison SN -48h</span>
+      <span>💚 Wave / OM</span>
+    </div>
+  </div>
+</section>
+
+<!-- POUR QUI -->
+<section class="for-who">
+  <div class="section-title">
+    <span class="label">Pour qui</span>
+    <h2>Conçu pour les pros 💼</h2>
+    <p>Si tes clients repartent avec un sachet anonyme, tu perds une pub gratuite à chaque vente</p>
+  </div>
+  
+  <div class="who-grid">
+    <div class="who-card">
+      <div class="who-icon">🧵</div>
+      <h3>Tailleurs</h3>
+      <p>Sachets pour rendre les vêtements à tes clients</p>
+    </div>
+    
+    <div class="who-card">
+      <div class="who-icon">💍</div>
+      <h3>Bijoutiers</h3>
+      <p>Cartons premium pour valoriser tes bijoux</p>
+    </div>
+    
+    <div class="who-card">
+      <div class="who-icon">🛍️</div>
+      <h3>Boutiques</h3>
+      <p>Mode, cosmétique, accessoires, parfumerie</p>
+    </div>
+    
+    <div class="who-card">
+      <div class="who-icon">🍰</div>
+      <h3>Pâtissiers</h3>
+      <p>Restaurants, traiteurs, food business</p>
+    </div>
+    
+    <div class="who-card">
+      <div class="who-icon">📦</div>
+      <h3>Tout commerce</h3>
+      <p>Tout vendeur qui livre des produits à ses clients</p>
+    </div>
+  </div>
+</section>
+
+<!-- POURQUOI ROI -->
+<section class="roi">
+  <div class="section-title">
+    <span class="label">Le calcul</span>
+    <h2>Pourquoi c'est rentable 💰</h2>
+    <p>Un sachet personnalisé n'est pas une dépense, c'est ton meilleur outil marketing</p>
+  </div>
+  
+  <div class="roi-grid">
+    <div class="roi-card">
+      <div class="roi-number">1</div>
+      <h3>Pub gratuite à vie</h3>
+      <p>Chaque sachet voyage : bus, marché, photos Instagram. Ton logo se balade gratuitement dans tout Dakar.</p>
+    </div>
+    
+    <div class="roi-card">
+      <div class="roi-number">2</div>
+      <h3>Client fidélisé</h3>
+      <p>Ton client garde ton sachet, voit ton numéro, te recontacte. Plus de perte de coordonnées.</p>
+    </div>
+    
+    <div class="roi-card">
+      <div class="roi-number">3</div>
+      <h3>ROI x10 minimum</h3>
+      <p>1 sachet à 200F + 1 nouveau client = 5.000F+ de chiffre d'affaires. Calcul fait.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS AVEC ONGLETS -->
+<section class="packs" id="packs">
+  <div class="section-title">
+    <span class="label">Nos packs</span>
+    <h2>Choisis ta gamme 📦</h2>
+    <p>Sachets normaux pour le quotidien, ou cartons premium pour le prestige</p>
+  </div>
+  
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('normal')">
+      <span class="tab-emoji">🛍️</span>
+      Sachets Normaux
+      <span class="tab-sub">Dès 15.000 F</span>
+    </button>
+    <button class="tab" onclick="switchTab('carton')">
+      <span class="tab-emoji">💎</span>
+      Sachets Cartons
+      <span class="tab-sub">Premium dès 20.000 F</span>
+    </button>
+  </div>
+  
+  <!-- GAMME NORMALE -->
+  <div class="packs-section active" id="normal-section">
+    <div class="packs-grid">
+      <div class="pack-card">
+        <div class="pack-emoji">📦</div>
+        <div class="pack-name">Pack Starter</div>
+        <div class="pack-qty">50 sachets normaux</div>
+        <div class="pack-price"><span class="currency">F</span>15.000</div>
+        <div class="pack-unit">soit 300 F/sachet</div>
+        
+        <ul class="pack-features">
+          <li>Logo + nom boutique</li>
+          <li>Numéro WhatsApp</li>
+          <li>Impression couleur HD</li>
+          <li>Livraison Sénégal incluse</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Starter%20NORMAL%20(50%20sachets%20-%2015.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+      
+      <div class="pack-card featured">
+        <div class="pack-badge">⭐ Populaire</div>
+        <div class="pack-emoji">🏪</div>
+        <div class="pack-name">Pack Boutique</div>
+        <div class="pack-qty">100 sachets normaux</div>
+        <div class="pack-price"><span class="currency">F</span>28.000</div>
+        <div class="pack-unit">soit 280 F/sachet</div>
+        
+        <ul class="pack-features">
+          <li>Logo + nom boutique</li>
+          <li>Numéro + adresse</li>
+          <li>Impression couleur HD</li>
+          <li>Livraison Sénégal incluse</li>
+          <li>5 sachets bonus offerts 🎁</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Boutique%20NORMAL%20(100%20sachets%20-%2028.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+      
+      <div class="pack-card">
+        <div class="pack-badge">💰 Best deal</div>
+        <div class="pack-emoji">💼</div>
+        <div class="pack-name">Pack Pro</div>
+        <div class="pack-qty">200 sachets normaux</div>
+        <div class="pack-price"><span class="currency">F</span>40.000</div>
+        <div class="pack-unit">soit 200 F/sachet — top éco</div>
+        
+        <ul class="pack-features">
+          <li>Logo + identité complète</li>
+          <li>Design sur mesure</li>
+          <li>Impression premium</li>
+          <li>Livraison express SN</li>
+          <li>10 sachets bonus offerts 🎁</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Pro%20NORMAL%20(200%20sachets%20-%2040.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+      
+      <div class="pack-card">
+        <div class="pack-emoji">🚀</div>
+        <div class="pack-name">Pack Business</div>
+        <div class="pack-qty">500 sachets normaux</div>
+        <div class="pack-price"><span class="currency">F</span>85.000</div>
+        <div class="pack-unit">soit 170 F/sachet — maxi éco</div>
+        
+        <ul class="pack-features">
+          <li>Design 100% sur mesure</li>
+          <li>Identité de marque complète</li>
+          <li>Impression premium HD</li>
+          <li>Livraison VIP au Sénégal</li>
+          <li>25 sachets bonus offerts 🎁</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Business%20NORMAL%20(500%20sachets%20-%2085.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+    </div>
+  </div>
+  
+  <!-- GAMME CARTON PREMIUM -->
+  <div class="packs-section" id="carton-section">
+    <div class="packs-grid">
+      <div class="pack-card">
+        <div class="pack-emoji">💎</div>
+        <div class="pack-name">Pack Prestige</div>
+        <div class="pack-qty">50 sachets carton premium</div>
+        <div class="pack-price"><span class="currency">F</span>20.000</div>
+        <div class="pack-unit">soit 400 F/sachet</div>
+        
+        <ul class="pack-features">
+          <li>Carton rigide premium</li>
+          <li>Logo HD couleur</li>
+          <li>Finition élégante</li>
+          <li>Livraison Sénégal incluse</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Prestige%20CARTON%20(50%20sachets%20-%2020.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+      
+      <div class="pack-card featured">
+        <div class="pack-badge">⭐ Populaire</div>
+        <div class="pack-emoji">👑</div>
+        <div class="pack-name">Pack Royal</div>
+        <div class="pack-qty">100 sachets carton premium</div>
+        <div class="pack-price"><span class="currency">F</span>35.000</div>
+        <div class="pack-unit">soit 350 F/sachet</div>
+        
+        <ul class="pack-features">
+          <li>Carton rigide premium</li>
+          <li>Logo HD + dorures</li>
+          <li>Identité complète</li>
+          <li>Finition haut de gamme</li>
+          <li>Livraison Sénégal incluse</li>
+          <li>5 sachets bonus offerts 🎁</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Royal%20CARTON%20(100%20sachets%20-%2035.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+      
+      <div class="pack-card">
+        <div class="pack-badge">💎 Best seller</div>
+        <div class="pack-emoji">🏛️</div>
+        <div class="pack-name">Pack Noblesse</div>
+        <div class="pack-qty">200 sachets carton premium</div>
+        <div class="pack-price"><span class="currency">F</span>55.000</div>
+        <div class="pack-unit">soit 275 F/sachet — top deal premium</div>
+        
+        <ul class="pack-features">
+          <li>Carton rigide premium</li>
+          <li>Design 100% sur mesure</li>
+          <li>Logo HD avec finitions luxe</li>
+          <li>Livraison VIP au Sénégal</li>
+          <li>10 sachets bonus offerts 🎁</li>
+        </ul>
+        
+        <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20veux%20le%20Pack%20Noblesse%20CARTON%20(200%20sachets%20-%2055.000F)" class="pack-cta">
+          💬 Commander
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIF -->
+<section class="compare">
+  <div class="section-title">
+    <span class="label">Aide au choix</span>
+    <h2>Normal ou Carton ? 🤔</h2>
+  </div>
+  
+  <div class="compare-grid">
+    <div class="compare-card normal">
+      <span class="compare-tag">Quotidien</span>
+      <h3>Sachets Normaux 🛍️</h3>
+      <ul>
+        <li>Plastique solide alimentaire</li>
+        <li>Pratique pour gros volumes</li>
+        <li>Prix imbattables (170-300F/u)</li>
+        <li>Idéal pour usage quotidien</li>
+      </ul>
+      <p class="ideal">Idéal pour : tailleurs, boutiques de mode, vendeurs en général, food business</p>
+    </div>
+    
+    <div class="compare-card premium">
+      <span class="compare-tag">Premium</span>
+      <h3>Sachets Cartons 💎</h3>
+      <ul>
+        <li>Carton rigide haut de gamme</li>
+        <li>Effet "écrin" qui valorise</li>
+        <li>Image PRESTIGE (275-400F/u)</li>
+        <li>Réutilisable = pub durable</li>
+      </ul>
+      <p class="ideal">Idéal pour : bijoutiers, parfumeurs, cosmétique, pâtissiers haut de gamme, boutiques prestige</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="section-title">
+    <span class="label">Comment ça marche</span>
+    <h2>4 étapes simples</h2>
+  </div>
+  
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h4>Tu choisis ton pack</h4>
+        <p>Normal ou Carton, 50 à 500 sachets. On te contacte sur WhatsApp dans 15 min.</p>
+      </div>
+    </div>
+    
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h4>On crée ta maquette</h4>
+        <p>Tu envoies ton logo + infos boutique. On te montre une maquette sous 24h.</p>
+      </div>
+    </div>
+    
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h4>Tu valides + acompte 50%</h4>
+        <p>Validation maquette + acompte via Wave/OM = on lance la production.</p>
+      </div>
+    </div>
+    
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <h4>Livraison partout au Sénégal 🚚</h4>
+        <p>Production 5 jours + livraison SN en moins de 48h. Solde à la livraison.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="section-title">
+    <span class="label">FAQ</span>
+    <h2>Questions fréquentes</h2>
+  </div>
+  
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-question">Je n'ai pas de logo, vous pouvez en créer un ?</div>
+      <div class="faq-answer">Oui ! Création de logo professionnel pour 10.000 FCFA (one-shot, à vie). Sinon, on peut imprimer juste ton nom de boutique en typographie élégante (inclus dans le prix).</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Vous livrez vraiment partout au Sénégal en 48h ?</div>
+      <div class="faq-answer">Oui, garanti. Dakar : 24h. Régions (Thiès, Saint-Louis, Touba, Mbour, Kaolack, Ziguinchor, etc.) : 48h max après production via Sedex/DHL. Frais de livraison INCLUS dans le prix.</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Quelle différence entre Normal et Carton ?</div>
+      <div class="faq-answer">Les Normaux sont en plastique alimentaire solide (idéaux pour tailleurs, boutiques mode, vendeurs courants). Les Cartons sont en matière rigide premium (obligatoire pour bijoutiers, parfumeurs, cosmétique haut de gamme).</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Combien de temps pour recevoir ma commande ?</div>
+      <div class="faq-answer">Production en 5 jours ouvrés + livraison Sénégal en 48h max. Au total : 6-7 jours après validation maquette. En express : 48h chrono (+5.000F).</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Puis-je voir une maquette avant de payer ?</div>
+      <div class="faq-answer">Oui ! Tu paies l'acompte 50% UNIQUEMENT après avoir validé la maquette. Zéro mauvaise surprise.</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Peut-on signer un contrat de fourniture annuel ?</div>
+      <div class="faq-answer">Bien sûr ! Pour les pros qui commandent régulièrement, on propose un contrat annuel avec -10 à -15% de remise sur toutes les commandes. Contacte-nous pour un devis personnalisé.</div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Quelle taille font les sachets ?</div>
+      <div class="faq-answer">Plusieurs tailles disponibles selon ton activité : petits (bijoux, cosmétique), moyens (vêtements, accessoires), grands (boubous, gros volumes). On valide avec toi avant impression.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final-cta">
+  <h2>Donne une image PRO<br>à ton business 🚀</h2>
+  <p>Tes premiers sachets personnalisés livrés cette semaine</p>
+  <a href="https://wa.me/221761370827?text=Salam%20!%20Je%20suis%20pro%20et%20je%20veux%20commander%20des%20sachets%20personnalis%C3%A9s" class="hero-cta">
+    💬 Commander sur WhatsApp
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">KaayPrints</div>
+  <div class="footer-tagline">Sachets personnalisés pour pros 🛍️</div>
+  
+  <div class="footer-info">
+    <div class="footer-info-item">
+      <strong>📍 Adresse</strong>
+      HLM Grand Dakar<br>
+      Dakar, Sénégal
+    </div>
+    <div class="footer-info-item">
+      <strong>📞 Contact</strong>
+      <a href="tel:+221761370827">+221 76 137 08 27</a><br>
+      <a href="https://wa.me/221761370827">WhatsApp 24/7</a>
+    </div>
+    <div class="footer-info-item">
+      <strong>🚚 Livraison</strong>
+      Partout au Sénégal<br>
+      En moins de 48h
+    </div>
+  </div>
+  
+  <div class="footer-contacts">
+    <a href="https://wa.me/221761370827">📱 WhatsApp</a>
+    <a href="https://instagram.com/kaayprints">📸 Instagram</a>
+    <a href="tel:+221761370827">📞 76 137 08 27</a>
+  </div>
+  
+  <div class="copyright">
+    © 2026 KaayPrints • HLM Grand Dakar, Sénégal
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/221761370827?text=Salam%20!%20J'ai%20une%20question%20sur%20vos%20sachets" class="float-wa" aria-label="Contacter sur WhatsApp">
+  💬
+</a>
+
+<script>
+function switchTab(tab) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.packs-section').forEach(s => s.classList.remove('active'));
+  
+  if (tab === 'normal') {
+    document.querySelectorAll('.tab')[0].classList.add('active');
+    document.getElementById('normal-section').classList.add('active');
+  } else {
+    document.querySelectorAll('.tab')[1].classList.add('active');
+    document.getElementById('carton-section').classList.add('active');
+  }
+}
+
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.addEventListener('click', () => {
+    item.classList.toggle('open');
+  });
+});
+</script>
+
+</body>
+</html>
